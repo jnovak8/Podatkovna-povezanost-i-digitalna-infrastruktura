@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Student>
+    <ime>Jan</ime>
+    <prezime>Novak</prezime>
+    <JMBG>1231231234</JMBG>
+    <datumRodenja>2005-05-09</datumRodenja>
+    <godinaStudija>2</godinaStudija>
+    <studijskiProgram>Informatika</studijskiProgram>
+    <adresa>
+        <ulica>Vrbik 8</ulica>
+        <grad>Zagreb</grad>
+        <postanskiBroj>10000</postanskiBroj>
+    </adresa>
+</Student>
