@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Student>
+    <ime>Jan</ime>
+    <prezime>Novak</prezime>
+    <JMBG>1231231234</JMBG>
+    <datumRodenja>2005-05-09</datumRodenja>
+    <godinaStudija>2</godinaStudija>
+    <kontakt>
+        <eMail>mail@mail.com</eMail>
+        <Telefon>1231231234</Telefon>
+    </kontakt>
+    <popisKolegija>
+        <kolegij1>
+            <nazivKolegija>Matematika 2</nazivKolegija>
+            <imeProfesora>Pero Perić</imeProfesora>
+            <brojECTSBodova>6</brojECTSBodova>
+        </kolegij1>
+        <kolegij2>
+            <nazivKolegija>Informatika</nazivKolegija>
+            <imeProfesora>Marko Markić</imeProfesora>
+            <brojECTSBodova>4</brojECTSBodova>
+        </kolegij2>
+        <kolegij3>
+            <nazivKolegija>Programiranje</nazivKolegija>
+            <imeProfesora>Ana Anić</imeProfesora>
+            <brojECTSBodova>5</brojECTSBodova>
+        </kolegij3>
+    </popisKolegija>
+</Student>
