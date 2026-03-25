@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Root element Knjižnice-->
+<Knjižnice>
+    <Knjižnica>
+        <Naziv>Gradska</Naziv>
+        <Adresa>Ilica 20, Zagreb</Adresa>
+        <!--Popis knjiga-->
+        <Knjige>
+            <!--Individualne knjige-->
+            <Knjiga>
+                <Naziv>Na Drini župrija</Naziv>
+                <Autor>Ivo Andrić</Autor>
+                <Godina>1945</Godina>
+                <Žanr>Roman</Žanr>
+                <Primjerci>5</Primjerci>
+            </Knjiga>
+            <Knjiga>
+                <Naziv>Zločin i kazna</Naziv>
+                <Autor>Fjodor Dostojevski</Autor>
+                <Godina>1866</Godina>
+                <Žanr>Roman</Žanr>
+                <Primjerci>3</Primjerci>
+            </Knjiga>
+        </Knjige>
+    </Knjižnica>
+    <Knjižnica>
+        <Naziv>Fakultetska</Naziv>
+        <Adresa>Vukovarska 58, Split</Adresa>
+        <!--Popis knjiga-->
+        <Knjige>
+            <!--Individualne knjige-->
+            <Knjiga>
+                <Naziv>C Programiranje</Naziv>
+                <Autor>Brian Kernighan</Autor>
+                <Godina>1988</Godina>
+                <Žanr>Informatika</Žanr>
+                <Primjerci>7</Primjerci>
+            </Knjiga>
+            <Knjiga>
+                <Naziv>Uvod u algoritme</Naziv>
+                <Autor>Thomas Cormen</Autor>
+                <Godina>2009</Godina>
+                <Žanr>Informatika</Žanr>
+                <Primjerci>4</Primjerci>
+            </Knjiga>
+            <Knjiga>
+                <Naziv>Hamlet</Naziv>
+                <Autor>William Shakespeare</Autor>
+                <Godina>1603</Godina>
+                <Žanr>Drama</Žanr>
+                <Primjerci>6</Primjerci>
+            </Knjiga>
+        </Knjige>
+    </Knjižnica>
+    
+</Knjižnice>
