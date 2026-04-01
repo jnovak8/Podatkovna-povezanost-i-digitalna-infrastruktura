@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Osoba [
+    <!ELEMENT Osoba (Ime,Prezime,MjestoStanovanja,Kontakt)>
+    <!ELEMENT Ime (#PCDATA)>
+    <!ELEMENT Prezime (#PCDATA)>
+    <!ELEMENT MjestoStanovanja (Adresa,Grad,Drzava)>
+    <!ELEMENT Kontakt (Mobitel,KucniTelefon,Email)>
+    <!ELEMENT Adresa (#PCDATA)>
+    <!ELEMENT Grad (#PCDATA)>
+    <!ELEMENT Drzava (#PCDATA)>
+    <!ELEMENT Mobitel (#PCDATA)>
+    <!ELEMENT KucniTelefon (#PCDATA)>
+    <!ELEMENT Email (#PCDATA)>
+
+    <!ATTLIST Osoba spol (M|Ž) #REQUIRED>
+]>
+<Osoba spol="M">
+    <Ime>Jan</Ime>
+    <Prezime>Novak</Prezime>
+    <MjestoStanovanja>
+        <Adresa>Ulica 123</Adresa>
+        <Grad>Neki Grad</Grad>
+        <Drzava>Neka Drzava</Drzava>
+    </MjestoStanovanja>
+    <Kontakt>
+        <Mobitel>123123123</Mobitel>
+        <KucniTelefon>987987987</KucniTelefon>
+        <Email>mail@mail.com</Email>
+    </Kontakt>
+</Osoba>
