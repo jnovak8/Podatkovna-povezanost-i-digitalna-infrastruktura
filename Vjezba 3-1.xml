@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Koristio sam "nar" i "rac" namespace te koje su njihove definicije
+     opisane na sukladnim primjerima web stranica-->
+
+<podaci xmlns:nar="http://primjer.com/narudzba"
+        xmlns:rac="http://primjer.com/racun">
+    <nar:broj>N-2026-015</nar:broj>
+    <nar:datum>2026-04-08</nar:datum>
+    <nar:iznos>189,99</nar:iznos>
+
+    <rac:broj>N-2026-015</rac:broj>
+    <rac:datum>2026-04-08</rac:datum>
+    <rac:iznos>189,99</rac:iznos>
+
+</podaci>
