@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<narudzba>
+    <kupac>Jan</kupac>
+    <datumNarudzbe>2000-01-01</datumNarudzbe>
+    <kolicina>1</kolicina>
+    <statusNarudbze>zaprimljena</statusNarudbze>
+    <ukupanIznos valuta="EUR">111.11</ukupanIznos>
+</narudzba>
