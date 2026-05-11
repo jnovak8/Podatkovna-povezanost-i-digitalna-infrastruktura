@@ -1,0 +1,18 @@
+<!-- 
+
+1. Sve elemente koji su neposredna djeca elementa <Studenti>.
+/Studenti/child::*
+
+2. Sve elemente koji su neposredna djeca svakog elementa <Student>.
+//Student/child::*
+
+3. Sve elemente <Kolokvij> koji imaju bilo koji atribut.
+//Kolokvij[@*]
+
+4. Sve atribute koji se nalaze bilo gdje u XML dokumentu.
+//@*
+
+5. Sve čvorove koji se nalaze unutar elementa <Predmet>, bez obzira na njihov naziv.
+//Predmet/node()
+
+-->

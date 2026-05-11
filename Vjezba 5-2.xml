@@ -1,0 +1,31 @@
+<!--
+
+1. Što vraća XPath izraz: //BBB[1]
+XML 
+DOM 
+JSON 
+JavaScript 
+
+2. Što vraća XPath izraz: /AAA/BBB[1]
+XML 
+
+3. Što vraća XPath izraz: //BBB[last()]
+XSLT 
+DOM 
+AJAX 
+JavaScript 
+
+4. Što vraća XPath izraz: /AAA/*[1]
+XML 
+
+5. Što vraća XPath izraz: //BBB[@id and @grupa]
+XML 
+PHP 
+DOM 
+
+6. Što vraća XPath izraz: //BBB[@id and not(@grupa)]
+XPath 
+JSON 
+JavaScript 
+
+-->
